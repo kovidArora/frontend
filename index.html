@@ -8,6 +8,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Set the theme before the page paints, so dark mode does not flash light first.
+    let theme;
+    try { theme = localStorage.getItem("theme"); } catch {}
+    document.documentElement.dataset.theme = theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
 </head>
 <body>
   <aside class="sidebar">
@@ -30,10 +36,26 @@
 
   <main class="main">
     <header class="page-head">
+    <div class="theme-control">
+      <span>Theme</span>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Dark theme" aria-pressed="false"></button>
+    </div>
       <p class="eyebrow">Production</p>
       <h1>All work</h1>
       <p class="subtitle" id="subtitle"></p>
     </header>
+
+    <section class="summary" id="summary" aria-label="Summary and filters"></section>
+
+    <div class="sort-bar" id="sort-bar">
+      <span>Sort by</span>
+      <button type="button" data-sort="id" aria-pressed="true">ID</button>
+      <button type="button" data-sort="client" aria-pressed="false">Client</button>
+      <button type="button" data-sort="status" aria-pressed="false">Status</button>
+      <label class="brand-filter">Brand
+        <select id="brand-select"><option value="">All brands</option></select>
+      </label>
+    </div>
 
     <table class="work-table">
       <thead>

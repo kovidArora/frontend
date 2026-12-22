@@ -2,3 +2,5 @@
 Q1) What all values are requiring urgent attention ? The amount of urgent entries need to mentioned at the top for quick access
 q2) In fact , what is the aggregate of all statuses ? how many are active , how many need review ? this can be solved by an showing the total sum at the top
 Q3) Is there a way to sort these things by client or by brand or status ? for better undestanding of the data we can put buttons in place that lets us sort the data
+
+Todo : add changes you made and how you used an AI chatbot
