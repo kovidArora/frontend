@@ -1,6 +1,21 @@
-
+Questions i asked : 
 Q1) What all values are requiring urgent attention ? The amount of urgent entries need to mentioned at the top for quick access
 q2) In fact , what is the aggregate of all statuses ? how many are active , how many need review ? this can be solved by an showing the total sum at the top
 Q3) Is there a way to sort these things by client or by brand or status ? for better undestanding of the data we can put buttons in place that lets us sort the data
 
-Todo : add changes you made and how you used an AI chatbot
+Things i changed : 
+- I added the a bar at the top of the table that sorts the data 
+- Added cards on top that shows the aggregates of various values such as total number of items, urgent items , blocked and so on
+- I made the cards also work as filters to only show that specific data
+- I added a dropdown to filter by brands . I chose to make it a dropdown because its easier to expand when another company's data is added to the database
+- I added a night theme , turning the whole colour pallete deep blue and all the black text turned white
+- I added a message for when the data fails to load.
+- I made the sidebar moveable on phones using @media
+
+How I used an AI chatbot:
+- I observed the current looks of the database and planned the things i needed to change the most. 
+- I jot down points that needed changing , how they needed to be changed and gave them to Claude
+- I gave claude a zip of the code base and told it to make the changes accordingly and consult me for everything that needs a decision taking
+- I also gave it a rule to store all the decisions we make in a text file for reference. 
+- It returned me a file with the issues as it understood and I reviewed the result. Afterwards , I came up with more changes that it needed to make 
+- Repeated the above steps until I was satisfied with the result I got. 
